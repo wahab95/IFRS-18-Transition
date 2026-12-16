@@ -395,14 +395,14 @@ Goodwill needs its own line if Saher has any (IFRS 18.103(d)).
 - *Owner:* accountant.
 - *Input:* maturity analysis (B.4).
 - *Output:* classification schedule.
-- A liability is current if any test in IFRS 18.101(a)–(d) applies, e.g. due within 12 months, or no right to defer settlement for at least 12 months. Deferred tax is never current (IFRS 18.98). Disclose amounts due within and after 12 months (IFRS 18.97).
+- A liability is current if any test in IFRS 18.101(a)–(d) applies, e.g. due within 12 months, or no right to defer settlement for at least 12 months. Deferred tax is never current (IFRS 18.98). For a line combining both, disclose amounts due within and after 12 months (IFRS 18.97).
 - **Judgement:** running finance is normally current.
 
 **A.3 Extra subtotals.**
 - *Owner:* financial reporting manager.
 - *Input:* the current statement of financial position.
 - *Output:* a list of subtotals kept.
-- Keep a subtotal only if it meets IFRS 18.24(a)–(d): IFRS amounts, fits the structure, consistent, and no more prominent than required totals.
+- Keep only subtotals meeting IFRS 18.24(a)–(d): IFRS amounts, fit the structure, consistent, no more prominent than required totals.
 
 **A.4 Statement of changes in equity.**
 - *Owner:* accountant.
